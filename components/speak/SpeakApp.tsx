@@ -617,9 +617,11 @@ function LessonOverview({
       </div>
 
       <div className="sp-intro-block">
-        {lesson.introduction.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
+        <ul className="sp-intro-list">
+          {lesson.introduction.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
         <div className="sp-outcomes">
           <p className="sp-outcomes-label">By the end, you will be able to</p>
           <ul>

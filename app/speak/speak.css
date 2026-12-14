@@ -815,6 +815,19 @@
   line-height: 1.55;
 }
 
+.sp-intro-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.975rem;
+}
+
+.sp-intro-list li::marker {
+  color: var(--sp-muted);
+}
+
 .sp-outcomes {
   margin-top: 0.5rem;
   padding-top: 0.85rem;
